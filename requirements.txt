@@ -1,6 +1,7 @@
 streamlit
 openai
 python-dotenv
-torch
-transformers
+torch==2.6.0
+transformers==4.51.3
 chromadb
+numpy==1.26.4
