@@ -1,0 +1,10 @@
+.env
+!.env.example
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.pyc
+
+data/
+chromaDB_RAG.py
+basic_RAG.py
